@@ -12,8 +12,8 @@ ReArk 是一款面向 HarmonyOS NEXT、Android 和 iOS 应用的桌面逆向与 
 
 | 系统 | 版本要求 | 点击直接下载 |
 | :---: | --- | --- |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/windows8/windows8-original.svg" width="44" height="44" alt="Windows"><br>Windows | Windows 10+<br>x64 | [![Setup x64](https://img.shields.io/badge/Setup-x64-0078D4?style=flat-square)](https://github.com/lkimuk/ReArk/releases/download/v1.2.0/ReArk-1.2.0-windows-x64-setup.exe) |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/apple/apple-original.svg" width="44" height="44" alt="macOS"><br>macOS | macOS 14.0+<br>Apple Silicon | [![DMG Apple Silicon](https://img.shields.io/badge/DMG-Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.2.0/ReArk-1.2.0-macos-arm64.dmg) |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/windows8/windows8-original.svg" width="44" height="44" alt="Windows"><br>Windows | Windows 10+<br>x64 | [![Setup x64](https://img.shields.io/badge/Setup-x64-0078D4?style=flat-square)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-windows-x64-setup.exe) |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/apple/apple-original.svg" width="44" height="44" alt="macOS"><br>macOS | macOS 14.0+<br>Apple Silicon / Intel | [![DMG Apple Silicon](https://img.shields.io/badge/DMG-Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-macos-arm64.dmg) [![DMG Intel](https://img.shields.io/badge/DMG-Intel-555555?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-macos-x86_64.dmg) |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/linux/linux-original.svg" width="44" height="44" alt="Linux"><br>Linux | x64<br>系统要求待公布 | 下个版本提供 |
 
 ## 功能亮点
@@ -59,15 +59,18 @@ ReArk 是一款面向 HarmonyOS NEXT、Android 和 iOS 应用的桌面逆向与 
 
 具体分析视图和设备操作取决于包格式、系统版本及设备能力。ABC 迹索工具和鸿蒙重签名功能适用于鸿蒙包。
 
-## 1.2.0 版本更新
+## 1.3.0 版本更新
 
-- 新增动态分析和运行时工作流，支持 Frida 插桩、CPU 仿真、内存转储和动态调试
-- 新增 APK 有界修改、重打包、对齐、签名和验签功能
-- 新增复刻模式，用于检测应用破解和篡改风险
-- 新增权限管理，以及在聊天框中动态切换模型
-- 支持图片附件和预览、`llama-server`，并支持通过 MCP Server 接入 REA 等外部工具
-- 增强 Android 内嵌 ELF 分析和 Agent 对原生构件的访问能力
-- 兼容旧式 IPA plist 格式，并改进工具、运行时和模型诊断信息
+- 新增 Linux 发行包（x86_64 AppImage）
+- 新增基于 Apple 账户的 IPA 重签名与安装，覆盖 Windows 和 macOS：支持双重认证、开发团队选择、证书管理、主应用与扩展的描述文件、受保护的签名材料缓存，以及加密的离线签名包
+- 将 iOS 安装与启动接入设备工作区和 Agent 工具，并内置 iOS 设备支持运行时
+- 新增 AirPlay 镜像和更完整的 iOS 设备信息（设备枚举、零售型号、内存、屏幕分辨率等）
+- 新增 Android 签名配置与 APK 签名、安装流程
+- 新增多根工作区、主页与最近目录导航、独立文件视图和文件预览控制
+- 新增 Agent 工作区会话和本地文档附件分析
+- 新增完整后端分析导出（ZIP64 支持）
+- 扩展 HarmonyOS ABC 索引、PE 资源字节访问和控制流图证据
+- 修复 IPA 归档输出、嵌套 Mach-O 签名、资源封印及若干界面问题
 
 ## 截图
 

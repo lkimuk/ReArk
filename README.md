@@ -12,9 +12,9 @@ Download the installer for your computer from [Latest release](https://github.co
 
 | OS | Requirements | Direct links |
 | :---: | --- | --- |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/windows8/windows8-original.svg" width="44" height="44" alt="Windows"><br>Windows | Windows 10+<br>x64 | [![Setup x64](https://img.shields.io/badge/Setup-x64-0078D4?style=flat-square)](https://github.com/lkimuk/ReArk/releases/download/v1.2.0/ReArk-1.2.0-windows-x64-setup.exe) |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/apple/apple-original.svg" width="44" height="44" alt="macOS"><br>macOS | macOS 14.0+<br>Apple Silicon | [![DMG Apple Silicon](https://img.shields.io/badge/DMG-Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.2.0/ReArk-1.2.0-macos-arm64.dmg) |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/linux/linux-original.svg" width="44" height="44" alt="Linux"><br>Linux | x64<br>System requirements to be announced | Coming in the next release |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/windows8/windows8-original.svg" width="44" height="44" alt="Windows"><br>Windows | Windows 10+<br>x64 | [![Setup x64](https://img.shields.io/badge/Setup-x64-0078D4?style=flat-square)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-windows-x64-setup.exe) |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/apple/apple-original.svg" width="44" height="44" alt="macOS"><br>macOS | macOS 14.0+<br>Apple Silicon / Intel | [![DMG Apple Silicon](https://img.shields.io/badge/DMG-Apple_Silicon-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-macos-arm64.dmg) [![DMG Intel](https://img.shields.io/badge/DMG-Intel-555555?style=flat-square&logo=apple&logoColor=white)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-macos-x86_64.dmg) |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/linux/linux-original.svg" width="44" height="44" alt="Linux"><br>Linux | x64<br>AppImage | [![AppImage x64](https://img.shields.io/badge/AppImage-x64-FCC624?style=flat-square&logo=linux&logoColor=black)](https://github.com/lkimuk/ReArk/releases/download/v1.3.0/ReArk-1.3.0-x86_64.AppImage) |
 
 ## Feature Highlights
 
@@ -59,15 +59,18 @@ Download the installer for your computer from [Latest release](https://github.co
 
 Available analysis views and device actions depend on the package format, operating system version, and device capabilities. ABC evidence tools and HarmonyOS re-signing are specific to HarmonyOS packages.
 
-## What's new in 1.2.0
+## What's new in 1.3.0
 
-- Added dynamic analysis and runtime workflows with Frida instrumentation, CPU emulation, memory dumping, and dynamic debugging
-- Added bounded APK modification, repackaging, alignment, signing, and signature verification
-- Added Reproduction Mode for detecting application cracking and tampering risks
-- Added permission management and dynamic model switching from the chat composer
-- Added image attachments and previews, `llama-server` support, and MCP Server integration for external tools such as REA
-- Improved Android embedded ELF analysis and Agent access to native artifacts
-- Added compatibility with legacy IPA plist formats and improved tool, runtime, and model diagnostics
+- Added a Linux distribution package (x86_64 AppImage)
+- Added Apple Account-based IPA re-signing and installation on Windows and macOS, including two-factor authentication, development team selection, certificate management, provisioning profiles for applications and extensions, protected signing-material storage, and encrypted offline signing packages
+- Connected iOS installation and launch to the device workspace and Agent tools, with bundled iOS device-support runtimes
+- Added AirPlay mirroring and richer iOS device information such as device enumeration, retail model names, memory, and screen resolution
+- Added Android signing profiles and APK signing and installation workflows
+- Added multi-root workspaces, home and recent-folder navigation, isolated file views, and file preview controls
+- Added Agent workspace sessions and local document attachments for analysis
+- Added complete backend analysis export with ZIP64 archive support
+- Expanded HarmonyOS ABC indexes, PE resource-byte access, and decoded control-flow graph evidence
+- Fixed IPA archive output, nested Mach-O signing, resource-seal handling, and several UI issues
 
 ## Screenshots
 
